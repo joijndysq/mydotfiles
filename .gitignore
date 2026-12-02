@@ -1,0 +1,25 @@
+# 默认忽略新文件；审核后再按路径加入公开清单。
+*
+!/.gitignore
+!/README.md
+!/kitty/
+!/nvim/
+!/nvim/lua/
+!/nvim/lua/config/
+!/nvim/lua/plugins/
+!/kitty/current-theme.conf
+!/kitty/kitty.conf
+!/nvim/.neoconf.json
+!/nvim/KEYMAPS.md
+!/nvim/LICENSE
+!/nvim/init.lua
+!/nvim/lazy-lock.json
+!/nvim/lazyvim.json
+!/nvim/lua/config/autocmds.lua
+!/nvim/lua/config/keymaps.lua
+!/nvim/lua/config/lazy.lua
+!/nvim/lua/config/options.lua
+!/nvim/lua/plugins/kitty.lua
+!/nvim/lua/plugins/markdown.lua
+!/nvim/lua/plugins/snacks.lua
+!/nvim/stylua.toml
